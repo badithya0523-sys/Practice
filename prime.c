@@ -14,10 +14,10 @@ int main(){
             }
         }
         if(count == 1){
-            printf("%d is a prime number. ",n);
+            printf("%d is a prime number",n);
         }
         else{
-            printf("%d is not a prime number.",n);
+            printf("%d is not a prime number",n);
         }
 
     }
